@@ -1,6 +1,6 @@
 # Asset Extractor
 
-A Rust desktop app for extracting Unity bundles on Linux and Windows, with automatic Beat Saber map metadata generation.
+A Rust desktop app for extracting Unity bundles on Linux and Windows.
 
 ## Get started
 
