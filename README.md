@@ -13,8 +13,6 @@ In **Home**, select a bundle, choose **Extract**, and select an output destinati
 
 The app exports supported assets, expands gzip TextAssets into `.dat` files, and generates a v4.0.1 `Info.dat`. Review **Console** for warnings before using the result as a song package. Unsupported assets may be preserved as raw files rather than playable media.
 
-For built-in Beat Saber songs, open the original bundle under `Beat Saber_Data/StreamingAssets/BeatmapLevelsData`. Keep the sibling `StreamingAssets/aa` folder available so the app can resolve environment settings.
-
 **Settings** offers saved themes and a default output folder. **About** provides release checks and executable updates. AppImages can update in the app, through Gear Lever, or by manual replacement. The built-in updater is hidden when Gear Lever registration is detected at startup.
 
 ## Build
